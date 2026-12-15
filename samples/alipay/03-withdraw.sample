@@ -1,0 +1,12 @@
+# 提现到银行卡：内部划转，不是支出
+# 这是「收入虚增」的元凶之一：收款已计收入，提现若再计收入就翻倍
+channel: ALIPAY
+expect: SUCCESS
+amountCents: 50000
+direction: OUT
+kind: TRANSFER
+merchant:
+cardTail:
+note: 划转要从收支统计中剔除，只影响账户余额分布
+---TEXT---
+支付宝 | 提现到招商银行储蓄卡 500.00元

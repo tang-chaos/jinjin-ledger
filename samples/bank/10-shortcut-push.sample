@@ -1,0 +1,9 @@
+channel: BANK
+expect: REVIEW
+amountCents: 8640
+direction: OUT
+kind: UNKNOWN
+cardTail: 2468
+note: 合成的银行 App 简版快捷支付通知，收款方待确认
+---TEXT---
+您账户2468于12月8日15:32在支付宝快捷支付86.40元

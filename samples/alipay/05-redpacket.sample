@@ -1,0 +1,11 @@
+# 收到红包：收入
+channel: ALIPAY
+expect: SUCCESS
+amountCents: 888
+direction: IN
+kind: INCOME
+merchant:
+cardTail:
+note: 「收到红包」与「发出红包」方向相反，必须按短语判
+---TEXT---
+支付宝 | 收到红包 8.88元

@@ -1,0 +1,7 @@
+# 验证码短信：不是交易
+channel: BANK
+expect: IGNORED
+reason: SECURITY_CODE
+note: 验证码数字绝不能被当成金额
+---TEXT---
+【招商银行】验证码123456，您正在进行支付，请勿泄露

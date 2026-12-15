@@ -1,0 +1,12 @@
+# 只有金额、没有方向：必须进人工确认，绝不猜
+# 「支付宝」本身含「支付」，剥离后就只剩一个裸金额
+channel: ALIPAY
+expect: REVIEW
+amountCents: 2000
+direction: UNKNOWN
+kind: UNKNOWN
+merchant:
+cardTail:
+note: 它可能是消费，也可能是退款到账。猜错比不记更糟
+---TEXT---
+支付宝 | 20.00元

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">斤斤计账</string>
+    <string name="notice_service_label">斤斤计账 · 通知采集</string>
+    <string name="a11y_label">斤斤计账 · 支付页读屏</string>
+    <string name="a11y_desc">仅在微信 / 支付宝的支付完成页读取屏幕文字，用于补全通知里缺失的商户名。不读取聊天内容，不联网，不上传。</string>
+    <string name="onboarding_title">三步开始记账</string>
+</resources>

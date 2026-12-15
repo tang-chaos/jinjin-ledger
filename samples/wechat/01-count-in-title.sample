@@ -1,0 +1,12 @@
+# 微信：标题里的「[48条]」不能当金额
+# 这是最经典的一类翻车：按「动作词附近的第一个数字」取数会得到 48 元
+channel: WECHAT
+expect: SUCCESS
+amountCents: 485
+direction: OUT
+kind: EXPENSE
+merchant:
+cardTail:
+note: 括号内的条数、卡号、期数都不能当金额
+---TEXT---
+微信支付 | [48条]微信支付：已支付¥4.85

@@ -1,0 +1,8 @@
+channel: BANK
+expect: SUCCESS
+amountCents: 1234
+direction: IN
+kind: INCOME
+note: 银行通知提供类型与金额字段，金额无需重复标注币种
+---TEXT---
+账户动账通知 | 交易类型：贷记 | 交易金额：12.34

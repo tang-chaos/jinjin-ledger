@@ -1,0 +1,6 @@
+channel: BANK
+expect: IGNORED
+reason: REMINDER
+note: 掉线时找回的失败通知也不可入账
+---TEXT---
+您账户2468于12月8日15:34在测试面包店快捷支付23.60元失败

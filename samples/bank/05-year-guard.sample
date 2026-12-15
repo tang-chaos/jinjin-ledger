@@ -1,0 +1,11 @@
+# 年份不能当金额
+channel: BANK
+expect: SUCCESS
+amountCents: 10000
+direction: OUT
+kind: EXPENSE
+merchant:
+cardTail:
+note: 「2026年」是日期；裸数字还要求两位小数，天然排除年份
+---TEXT---
+【中国银行】2026年12月8日 您账户支出人民币100.00元

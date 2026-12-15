@@ -1,0 +1,11 @@
+# 退款成功：方向 IN，语义 REFUND
+channel: ALIPAY
+expect: SUCCESS
+amountCents: 3200
+direction: IN
+kind: REFUND
+merchant:
+cardTail:
+note: 退款是冲减支出，统计时应与原交易按净额算
+---TEXT---
+支付宝 | 退款成功 ¥32.00 已原路退回

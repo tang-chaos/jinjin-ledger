@@ -1,0 +1,7 @@
+# 额度提醒：不是资金流动
+channel: BANK
+expect: IGNORED
+reason: REMINDER
+note: 额度类通知里的金额是「可用额度」，与本次收支无关
+---TEXT---
+【工商银行】您尾号5678的信用卡可用额度为人民币50,000.00元

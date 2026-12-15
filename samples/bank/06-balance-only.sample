@@ -1,0 +1,7 @@
+# 纯余额通知：没有任何交易动词
+channel: BANK
+expect: IGNORED
+reason: REMINDER
+note: 别把余额查询当成一笔收入
+---TEXT---
+【建设银行】您账户余额为人民币8,000.00元

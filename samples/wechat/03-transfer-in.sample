@@ -1,0 +1,12 @@
+# 别人向我转账：收入短语必须先于支出短语匹配
+# 否则「向我转账」会被「向…转账」抢走，记成一笔假支出
+channel: WECHAT
+expect: SUCCESS
+amountCents: 10000
+direction: IN
+kind: INCOME
+merchant:
+cardTail:
+note: 对手方是个人，不属于「本人账户划转」，因此计收入而非划转
+---TEXT---
+微信支付 | 张三向我转账100.00元

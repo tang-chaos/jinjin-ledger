@@ -1,0 +1,11 @@
+# 微信收款到账：这是收入，不是支出
+channel: WECHAT
+expect: SUCCESS
+amountCents: 100
+direction: IN
+kind: INCOME
+merchant:
+cardTail:
+note: 品牌名「微信支付」里含「支付」，若不先剥离会被判成支出
+---TEXT---
+微信支付收款1.00元

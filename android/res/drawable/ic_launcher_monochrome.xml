@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cutouts keep the expressions readable after the launcher applies its tint. -->
+    <path android:fillColor="#FF000000" android:fillType="evenOdd" android:pathData="
+        M25,54 C24,39 37,30 52,30 C54,30 56,30 58,30.4
+        C61,26 66,24.7 72,26 C72.6,29.7 70.6,33.1 68,34.7
+        C76.5,39 82,46.1 83,54 C85,71 74,82 57,83 C39,84 24,74 25,54 Z
+        M38.5,50.7 C38.5,46.7 41.2,44.4 44.4,44.4 C47.6,44.4 49.8,47 49.8,50.7
+        C49.8,54.4 47.6,57 44.4,57 C41.2,57 38.5,54.4 38.5,50.7 Z
+        M57.9,50 C57.9,46 60.6,43.7 63.8,43.7 C67,43.7 69.2,46.3 69.2,50
+        C69.2,53.7 67,56.3 63.8,56.3 C60.6,56.3 57.9,53.7 57.9,50 Z
+        M47.4,60.2 Q53.3,63.9 59.6,59.8 Q61.4,58.8 61.2,61
+        Q60.3,67.7 53.8,68.1 Q47.9,68.2 46.2,62 Q45.7,59.4 47.4,60.2 Z" />
+</vector>

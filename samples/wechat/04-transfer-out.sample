@@ -1,0 +1,11 @@
+# 我向别人转账：真实支出（人情/转账），不是内部划转
+channel: WECHAT
+expect: SUCCESS
+amountCents: 20000
+direction: OUT
+kind: EXPENSE
+merchant: 李四
+cardTail:
+note: 转给他人 ≠ 划转。只有转到本人账户才算 TRANSFER
+---TEXT---
+微信支付 | 转账给李四 200.00元

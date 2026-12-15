@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.hprof
+
+# 构建产物与本地环境
+**/build/
+.kotlin/
+deliver/
+*.apk
+*.idsig
+*.keystore
+*.jks
+
+# 本地资料和凭据
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.csv
+*.log
+AndroidManifest.xml.bak

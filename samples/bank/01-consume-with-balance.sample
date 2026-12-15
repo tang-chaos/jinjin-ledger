@@ -1,0 +1,12 @@
+# 银行短信：同一句话里同时有交易额和余额
+# 必须靠「余额」上下文把 1,268.45 降权，否则会记错金额
+channel: BANK
+expect: SUCCESS
+amountCents: 3200
+direction: OUT
+kind: EXPENSE
+merchant: 星巴克
+cardTail: 1234
+note: 银行认「人民币」锚点最稳，卡号与余额都可能长得像金额
+---TEXT---
+【招商银行】您账户1234于12月8日15:32在星巴克消费人民币32.00元，余额人民币1,268.45元

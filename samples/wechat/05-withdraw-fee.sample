@@ -1,0 +1,11 @@
+# 提现手续费：是费用，不是划转本金
+channel: WECHAT
+expect: SUCCESS
+amountCents: 10
+direction: OUT
+kind: FEE
+merchant:
+cardTail:
+note: 同时含「提现」与「手续费」，费用类判定优先于划转
+---TEXT---
+微信支付 | 提现手续费0.10元

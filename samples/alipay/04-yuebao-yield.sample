@@ -1,0 +1,12 @@
+# 余额宝收益：是投资收入，不是划转
+# 「余额宝」含「余额」，若余额惩罚不排除余额宝，这笔金额会被打成低分
+channel: ALIPAY
+expect: SUCCESS
+amountCents: 5
+direction: IN
+kind: INCOME
+merchant:
+cardTail:
+note: 收益类金额极小，量级不该被当成噪声丢弃
+---TEXT---
+支付宝 | 余额宝昨日收益 0.05元

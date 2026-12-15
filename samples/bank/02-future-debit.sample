@@ -1,0 +1,7 @@
+# 未来时态：是提醒，不是交易
+channel: BANK
+expect: IGNORED
+reason: FUTURE_TENSE
+note: 「将于…自动扣款」里的金额是合法的，但它还没发生
+---TEXT---
+【招商银行】您尾号1234的信用卡将于12月10日自动扣款19.90元，请确保余额充足

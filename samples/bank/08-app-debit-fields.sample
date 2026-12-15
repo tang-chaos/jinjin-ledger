@@ -1,0 +1,8 @@
+channel: BANK
+expect: SUCCESS
+amountCents: 3780
+direction: OUT
+kind: EXPENSE
+note: 合成农行多行通知，正文以类型、金额和余额字段组织
+---TEXT---
+账户动账通知 | 变动类型：支取 | 变动金额：CNY 37.80 | 账户余额：CNY 682.20

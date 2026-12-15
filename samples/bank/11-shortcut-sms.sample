@@ -1,0 +1,10 @@
+channel: BANK
+expect: REVIEW
+amountCents: 8640
+direction: OUT
+kind: UNKNOWN
+cardTail: 2468
+merchant: 示例基金销售有限公司
+note: 对应的合成银行短信详版，基金销售渠道的用途待确认
+---TEXT---
+【招商银行】您账户2468于12月8日15:32在支付宝-示例基金销售有限公司快捷支付86.40元

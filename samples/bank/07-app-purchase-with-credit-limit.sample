@@ -1,0 +1,8 @@
+channel: BANK
+expect: SUCCESS
+amountCents: 2860
+direction: OUT
+kind: EXPENSE
+note: 合成招行消费通知，交易额与可用额度同在
+---TEXT---
+招商银行信用卡 | 您尾号1234的信用卡于12月8日15:32消费人民币28.60元，可用额度人民币12,345.00元。

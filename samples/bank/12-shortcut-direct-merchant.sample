@@ -1,0 +1,9 @@
+channel: BANK
+expect: SUCCESS
+amountCents: 2360
+direction: OUT
+kind: EXPENSE
+merchant: 测试面包店
+note: 银行快捷支付明确标出普通商户
+---TEXT---
+您账户2468于12月8日15:33在支付宝-测试面包店快捷支付23.60元
